@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" role="img" aria-labelledby="title desc">
+  <title id="title">如意金股 RuyiDailyStockAnalysis logo for light backgrounds</title>
+  <desc id="desc">Horizontal logo with a red bullish candlestick icon and bilingual wordmark.</desc>
+  <defs>
+    <linearGradient id="markBg" x1="18" y1="16" x2="204" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#263b54"/>
+      <stop offset="0.54" stop-color="#101a2a"/>
+      <stop offset="1" stop-color="#07111f"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="42" y1="160" x2="186" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9f650f"/>
+      <stop offset="0.5" stop-color="#ffe48a"/>
+      <stop offset="1" stop-color="#c98b18"/>
+    </linearGradient>
+    <linearGradient id="red" x1="120" y1="50" x2="158" y2="177" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff725c"/>
+      <stop offset="0.44" stop-color="#ef241f"/>
+      <stop offset="1" stop-color="#8d0713"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#0f2437" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+  <rect x="16" y="16" width="208" height="208" rx="54" fill="url(#markBg)"/>
+  <g opacity="0.28" stroke="#6da3c7" stroke-width="1.5">
+    <path d="M20 168 168 20"/>
+    <path d="M46 212 212 46"/>
+    <path d="M88 226 226 88"/>
+  </g>
+  <g filter="url(#shadow)" fill="none">
+    <circle cx="120" cy="120" r="82" stroke="#e6c05c" stroke-width="7"/>
+    <circle cx="120" cy="120" r="67" stroke="#6f8199" stroke-width="2" opacity="0.55"/>
+    <path d="M50 152 82 133 111 114 142 91 184 68" stroke="#241200" stroke-width="12" opacity="0.42"/>
+    <path d="M50 152 82 133 111 114 142 91 184 68" stroke="url(#gold)" stroke-width="7" stroke-linecap="round"/>
+    <path d="M176 59 192 61 185 76" stroke="url(#gold)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M139 46v139" stroke="#ffe7aa" stroke-width="5" stroke-linecap="round"/>
+    <rect x="120" y="65" width="38" height="95" rx="10" fill="url(#red)"/>
+    <path d="M132 71h15c5 0 9 4 9 9v12c-13-1-24-4-35-10 1-7 5-11 11-11Z" fill="#f5f0d8" opacity="0.9"/>
+  </g>
+  <text x="260" y="102" fill="#172238" font-size="58" font-weight="800" font-family="'Microsoft YaHei UI','PingFang SC','Noto Sans CJK SC',Arial,sans-serif">如意金股</text>
+  <text x="262" y="156" fill="#a66d11" font-size="27" font-weight="700" letter-spacing="1.8" font-family="Inter,'Segoe UI',Arial,sans-serif">RuyiDailyStockAnalysis</text>
+  <text x="264" y="190" fill="#63798d" font-size="18" font-weight="600" letter-spacing="3.2" font-family="Inter,'Segoe UI',Arial,sans-serif">AI QUANT RADAR</text>
+</svg>
