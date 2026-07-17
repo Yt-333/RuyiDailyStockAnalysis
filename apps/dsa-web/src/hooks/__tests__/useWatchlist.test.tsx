@@ -83,4 +83,21 @@ describe('useWatchlist', () => {
     expect(mockRemoveFromWatchlist).toHaveBeenCalledWith('aapl');
     expect(mockAddToWatchlist).not.toHaveBeenCalled();
   });
+
+  it('shows readable Chinese feedback after adding a stock', async () => {
+    mockAddToWatchlist.mockResolvedValue(['600519']);
+
+    const { result } = renderHook(() => useWatchlist());
+
+    await waitFor(() => {
+      expect(result.current.isLoading).toBe(false);
+    });
+
+    await act(async () => {
+      await result.current.addToWatchlist('600519');
+    });
+
+    expect(result.current.watchlistCodes).toEqual(['600519']);
+    expect(result.current.actionMessage).toBe('已加入自选 600519');
+  });
 });

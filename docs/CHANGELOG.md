@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+- [改进] Web 首页背景增强量化网格、雷达扫描和突破趋势线等科技感元素，并修正自选股添加/移除反馈文案的乱码显示。
+
 - [改进] Web 首页宽屏布局改为全视口工作台：移除居中限宽，固定桌面导航与任务/自选栏槽位，报告区仅纵向滚动并在宽屏使用自适应主栏加 18rem 指标栏。
 
 - [测试] 新增 Web 全页面 Playwright 验收：统一检查路由、核心元素、控制台、页面异常与失败 API，并在通过后输出脱敏截图及 JSON 报告
